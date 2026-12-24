@@ -218,7 +218,7 @@ The models are not sufficiently reliable or appropriate for real-world legal, se
 
 **Your Name**
 
-GitHub: https://github.com/YOUR_USERNAME
+GitHub: https://github.com/maryamparishey-dotcom
 
 ---
 
